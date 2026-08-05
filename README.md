@@ -1,6 +1,6 @@
 ## Hi Peoples^_^
 I´m Enzo Lucas, a full stack trainee developer 
-<img src="https://tenor.com/pt-BR/view/waving-hi-gif-3652154260368414441.gif"  height="150" width="150" alt="Acenando" align="right" />
+<img src="https://tenor.com/pt-BR/view/waving-hi-gif-3652154260368414441.gif"  height="185" width="185" alt="Acenando" align="right" />
 
 
  
